@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Tic Tac Toe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="A beautiful and interactive Tic Tac Toe game with an AI mode.">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Tic Tac Toe</h1>
+            <div class="controls">
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Theme">
+                    <svg id="moonIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sunIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <section class="game-settings">
+            <label class="switch-container">
+                <span>Play vs AI</span>
+                <input type="checkbox" id="aiToggle">
+                <span class="slider"></span>
+            </label>
+        </section>
+
+        <section class="scoreboard">
+            <div class="score-card player-x">
+                <span class="label">Player X</span>
+                <span class="score" id="scoreX">0</span>
+            </div>
+            <div class="score-card draws">
+                <span class="label">Draws</span>
+                <span class="score" id="scoreDraws">0</span>
+            </div>
+            <div class="score-card player-o">
+                <span class="label">Player O</span>
+                <span class="score" id="scoreO">0</span>
+            </div>
+        </section>
+
+        <section class="status-board">
+            <h2 id="statusMessage">Player X's Turn</h2>
+        </section>
+
+        <section class="game-board">
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </section>
+
+        <footer>
+            <button id="restartBtn" class="primary-btn">Restart Game</button>
+        </footer>
+    </div>
+    
+    <canvas id="confetti" class="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
